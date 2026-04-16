@@ -1,0 +1,22 @@
+# Datos privados de usuarios (NUNCA subir)
+Base de Datos/
+*.xlsx
+*.xls
+
+# Logo institucional (opcional)
+epre_logo.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
